@@ -9,8 +9,6 @@ uv sync
 uv run app.py
 ```
 
-Open http://127.0.0.1:5000.
-
 ## Adding your media
 
 Drop files into these folders and refresh. Files are sorted by name
