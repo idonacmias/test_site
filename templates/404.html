@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site.title }}{% endblock %}
+{% block content %}
+<section class="hero hero-small">
+  <div class="container center">
+    <p class="eyebrow">404</p>
+    <h1 class="title-sm">This page drifted away</h1>
+    <p class="lead">Take a slow breath. Let's find our way back.</p>
+    <a href="{{ url_for('index') }}" class="btn btn-primary">Return home</a>
+  </div>
+</section>
+{% endblock %}
