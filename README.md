@@ -9,6 +9,16 @@ uv sync
 uv run app.py
 ```
 
+## Run in production (Gunicorn)
+
+```bash
+uv sync
+uv run gunicorn app:app
+```
+
+This serves the site on port 8000 using the settings in `gunicorn.conf.py`.
+Change them with environment variables, e.g. `PORT=8080 WEB_CONCURRENCY=4 uv run gunicorn app:app`.
+
 ## Adding your media
 
 Drop files into these folders and refresh. Files are sorted by name
@@ -32,6 +42,7 @@ audio folder is empty, the Listen section says recordings are coming soon.
 
 ```
 app.py              Flask app, media discovery, placeholder data
+gunicorn.conf.py    Production server settings
 templates/          base.html (layout), index.html (page), 404.html
 static/css/         style.css
 static/js/          main.js (breathing guide, lightbox, audio player)

@@ -79,19 +79,15 @@ source = { virtual = "." }
 dependencies = [
     { name = "flask", version = "3.0.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.9'" },
     { name = "flask", version = "3.1.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.9'" },
-]
-
-[package.dev-dependencies]
-prod = [
     { name = "gunicorn", version = "23.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "gunicorn", version = "27.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "flask", specifier = ">=2.2" }]
-
-[package.metadata.requires-dev]
-prod = [{ name = "gunicorn", specifier = ">=21" }]
+requires-dist = [
+    { name = "flask", specifier = ">=2.2" },
+    { name = "gunicorn", specifier = ">=21" },
+]
 
 [[package]]
 name = "flask"

@@ -1,12 +1,10 @@
 [project]
 name = "eilania"
 version = "0.1.0"
-description = "Eilania landing page built with Flask"
+description = "Sound Healing site built with Flask"
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
     "flask>=2.2",
+    "gunicorn>=21",
 ]
-
-[dependency-groups]
-prod = ["gunicorn>=21"]
